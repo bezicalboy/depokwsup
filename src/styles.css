@@ -1,0 +1,44 @@
+:root {
+  --bg: #1a0d14;
+  --bg-soft: #2a1320;
+  --rose: #ff5d8f;
+  --rose-soft: #ffa6c1;
+  --gold: #f3d6a4;
+  --cream: #fff4f7;
+  --ink: #f7e9ef;
+  --muted: #c89bab;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(1200px 600px at 50% -10%, #3a1525 0%, transparent 60%),
+    linear-gradient(160deg, #1a0d14 0%, #20101a 50%, #160a11 100%);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+::selection {
+  background: var(--rose);
+  color: #fff;
+}
